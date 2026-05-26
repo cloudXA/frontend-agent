@@ -3,3 +3,4 @@ dist
 .env
 .agent-browser-profile
 npm-debug.log*
+.agent-chrome-profile
